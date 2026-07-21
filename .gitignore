@@ -1,0 +1,52 @@
+# Dependencies and Next.js output
+node_modules/
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Environment files (safe examples remain permitted)
+.env
+.env.*
+!.env.example
+
+# Test output
+coverage/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Downloaded media must never enter the repository
+*.mp4
+*.webm
+*.mov
+*.ogv
+*.mp3
+*.m4a
+*.ogg
+*.wav
+
+# Operating-system artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# TypeScript cache
+*.tsbuildinfo
