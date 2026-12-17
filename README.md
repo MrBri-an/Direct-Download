@@ -60,3 +60,17 @@ npm test
 The Phase 6 read-only audits reported zero known runtime or development vulnerabilities (0 at every severity). No package versions changed. `sharp` is an optional runtime dependency brought in by Next.js, while `unrs-resolver` is development-only through `eslint-config-next`; both declare install scripts in the lockfile, and no later phase approved or manually executed them.
 
 Phase 7 did not obtain local HTTP responses because the development runtime could not be reached reliably in the execution environment; all spawned development processes were stopped. Physical-device/browser checks, live NASA compatibility, deployed production CSP, and production Core Web Vitals remain unverified and are release-verification blockers. Phase 8 requires explicit approval.
+
+
+--------
+17/12/2026 : I found myself crying in the middle of the night.
+Tears dropping down my eyes. My eyes filled with waters which makes it blurry. 
+My heart feels heavy. 
+I do not know why i feel this way.
+It is past 1am and i can't sleep.
+I feel worried. 
+It hasn't been easy. Life has been a lot lately. 
+I am still trying to navigate things. 
+I pray all these worries come to an end. 
+I pray for days where i can go to bed early without feeling worried. 
+Life is a lot.
